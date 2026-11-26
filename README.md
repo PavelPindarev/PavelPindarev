@@ -1,7 +1,7 @@
 
 ## About me
 
-<h3 align="center">Software Engineer | Web3 Security Researcher</h3>
+<h3 align="center">Software Engineer | Smart Contract Security Researcher</h3>
 
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=pavelpindarev&label=Profile%20views&color=0e75b6&style=flat" alt="pavelpindarev" /> </p>
 
